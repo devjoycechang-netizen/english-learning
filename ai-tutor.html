@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 英文老師｜English Learning</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <h1>🤖 AI English Teacher</h1>
+            <p>你的專屬 AI 英文老師</p>
+        </div>
+    </header>
+
+    <main class="home-container">
+
+        <div class="tutor-header">
+            <a href="index.html" class="back-button">← 回到首頁</a>
+            <h2>與 AI 老師聊天</h2>
+            <p>放心使用英文，不怕犯錯！</p>
+        </div>
+
+        <section class="chat-card">
+
+            <div class="chat-settings">
+                <label for="learningMode">學習模式</label>
+
+                <select id="learningMode">
+                    <option value="free">自由聊天</option>
+                    <option value="guided">引導式學習</option>
+                </select>
+            </div>
+
+            <div id="chatMessages" class="chat-messages">
+                <div class="message assistant">
+                    <div class="message-label">🤖 AI 老師</div>
+                    <div class="message-content">
+                        Hello! Nice to meet you!
+                        <br>
+                        I'm your English teacher.
+                        <br>
+                        今天想練習什麼英文呢？
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <textarea
+                    id="messageInput"
+                    placeholder="輸入英文訊息..."
+                    rows="2"
+                ></textarea>
+
+                <button id="sendButton" class="primary-button">
+                    送出
+                </button>
+            </div>
+
+            <p id="chatStatus" class="chat-status"></p>
+
+        </section>
+
+    </main>
+
+    <script src="js/ai-tutor.js"></script>
+</body>
+</html>
