@@ -245,3 +245,152 @@ body {
         max-width: 95%;
     }
 }
+
+.chat-toolbar {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.chat-toolbar-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.chat-toolbar-right select {
+    padding: 8px 12px;
+    border: 1px solid #e7a5b5;
+    border-radius: 20px;
+    background: #fff;
+    color: #555;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.clear-chat-button {
+    padding: 8px 16px;
+    border: 1px solid #e7a5b5;
+    border-radius: 20px;
+    background: #fff;
+    color: #c76f88;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.clear-chat-button:hover {
+    background: #fff0f3;
+    transform: translateY(-1px);
+}
+
+.chat-settings {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.chat-settings .clear-chat-button {
+    margin-left: auto !important;
+}
+
+
+/* ==============================
+   AI 老師回覆美化
+============================== */
+
+/* AI 回覆內容 */
+.message.assistant .message-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* 開頭文字 */
+.assistant-introduction {
+    line-height: 1.8;
+    margin-bottom: 4px;
+}
+
+/* 學習區塊 */
+.learning-section {
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: #fff8fa;
+    border: 1px solid #f2dce3;
+}
+
+/* 區塊標題 */
+.learning-section-title {
+    font-weight: 700;
+    color: #b7657d;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+/* 區塊內容 */
+.learning-section-content {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* 原句 */
+.section-original {
+    background: #f8f8f8;
+    border-color: #e8e8e8;
+}
+
+/* 修正 */
+.section-correction {
+    background: #f0faf5;
+    border-color: #ccebd9;
+}
+
+.section-correction .learning-section-title {
+    color: #37875e;
+}
+
+/* 中文解釋 */
+.section-explanation {
+    background: #fff9ed;
+    border-color: #f1e2bd;
+}
+
+.section-explanation .learning-section-title {
+    color: #a77b35;
+}
+
+/* 自然表達 */
+.section-natural-expression {
+    background: #f5f3ff;
+    border-color: #ded7f7;
+}
+
+.section-natural-expression .learning-section-title {
+    color: #7964b0;
+}
+
+/* 手機版 */
+@media (max-width: 600px) {
+    .learning-section {
+        padding: 12px;
+    }
+
+    .learning-section-title {
+        font-size: 14px;
+    }
+
+    .learning-section-content {
+        font-size: 14px;
+    }
+}
